@@ -1,0 +1,9 @@
+#Dependecies
+/node_modules
+/dist
+/build
+package-lock.json
+dados_treino_30dias.json
+AGENTS.md
+#Enviroment variables
+.env

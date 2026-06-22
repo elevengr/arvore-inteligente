@@ -1,0 +1,38 @@
+{
+  "name": "arvore-inteligente",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "training": "tsx src/server/core/training.ts",
+    "start": "tsx src/server/api/server.ts & tsx src/server/db/seed.ts",
+    "seed": "tsx src/server/db/seed.ts",
+    "collect": "tsx src/server/core/colectHistoricalData.ts",
+    "teste-arduino": "tsx src/server/arduino/collectData.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@influxdata/influxdb-client": "^1.35.0",
+    "@serialport/parser-readline": "^13.0.0",
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-node": "^4.22.0",
+    "@types/node": "^25.9.1",
+    "axios": "^1.17.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "serialport": "^13.0.0",
+    "tfjs-node": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  }
+}
